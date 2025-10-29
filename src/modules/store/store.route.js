@@ -12,6 +12,6 @@ storeRouter.post("/createStore", isLoggedIn("store-admin"),  validate(createStor
 storeRouter.get("/getStore", isLoggedIn("store-admin"), getStoreDetails);
 storeRouter.put("/updateStore", isLoggedIn("store-admin"), validate(updateStoreSchema), updateStore);
 storeRouter.delete("/deleteStore", isLoggedIn("store-admin"), deleteStore);
-storeRouter.get("/getAllStores", isLoggedIn("super-Admin"), getAllStores);
+storeRouter.get("/getAllStores", isLoggedIn(["superAdmin"]), getAllStores);
 
 export default storeRouter;

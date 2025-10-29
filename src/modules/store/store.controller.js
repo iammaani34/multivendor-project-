@@ -108,7 +108,6 @@ export const deleteStore = asyncHandler(async (req, res) => {
     StoreProductFeedback.deleteMany({ storeId }),
     StoreProductReview.deleteMany({ storeId }),
     StoreProductCategory.deleteMany({ storeId }),
-    StoreCategory.deleteMany({ storeId }),
   ]);
 
   await Store.deleteOne({ _id: storeId });
